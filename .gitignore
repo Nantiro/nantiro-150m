@@ -1,0 +1,11 @@
+# downloaded by run.sh setup (launcher binaries, guess table and weights come from Hugging Face / the GitHub release)
+/mac/nantiro
+/mac/drafts.bin
+/windows/nantiro.exe
+/windows/drafts.bin
+/model
+# local results
+/mac/speed-result-*.txt
+/windows/speed-result-*.txt
+*.part
+.DS_Store
